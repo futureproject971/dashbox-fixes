@@ -1,5 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T23:26:52.757Z",
-  "games": {}
+  "updatedAt": "2026-12-01T23:27:05.984Z",
+  "games": {
+    "4001890": {
+      "title": "How to Fish",
+      "installDir": "How to Fish",
+      "fixes": [
+        {
+          "versao": "1.0.0",
+          "tipo": "online",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4001890-v1.0.0/fix-4001890-v1.0.0-9f6a92.zip",
+          "sha256": "a79cb8e98406935703fe5e3589d869ba53f3732c4dc0ed8f54241e7fd8b1ca7d",
+          "bytes": 11762381,
+          "changelog": "Correção online - Build 25604825",
+          "criadoEm": "2026-12-01T23:27:05.655Z"
+        }
+      ]
+    }
+  }
 }
