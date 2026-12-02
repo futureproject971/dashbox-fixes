@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T01:24:48.305Z",
+  "updatedAt": "2026-12-02T01:31:30.990Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -90,6 +90,15 @@
       "title": "How to Fish",
       "installDir": "How to Fish",
       "fixes": [
+        {
+          "versao": "20261201-2230",
+          "tipo": "bypass",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4001890-v20261201-2230/fix-4001890-v20261201-2230-2ffda2.zip",
+          "sha256": "8ae7b2f946fb961d756ee9655cd6a4d9c1736bde32dfb4a373f70bc6fad46f59",
+          "bytes": 11762150,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-02T01:31:30.693Z"
+        },
         {
           "versao": "1.0.0",
           "tipo": "online",
