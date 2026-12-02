@@ -1,157 +1,94 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T01:36:46.494Z",
+  "updatedAt": "2026-12-02T01:37:29.193Z",
   "games": {
     "40100": {
-      "title": "Supreme Commander 2",
-      "installDir": "AppID 40100",
+      "title": "Supreme Commander 2 — online v20261201-2234",
+      "installDir": "",
       "fixes": [
         {
-          "versao": "20261201-2234",
+          "versao": "v20261201-2234",
           "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-40100-v20261201-2234/fix-40100-v20261201-2234-8859d8.zip",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-40100-v20261201-2234/fix-40100-v20261201-2234-06767f.zip",
           "sha256": "2e594b9a88d36f1230cd7f0d5f2d0c7b1c749085da77366298d61f926b1cbd2e",
           "bytes": 2338,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:34:59.595Z"
-        },
-        {
-          "versao": "20261201-2210",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-40100-v20261201-2210/fix-40100-v20261201-2210-997495.zip",
-          "sha256": "2e594b9a88d36f1230cd7f0d5f2d0c7b1c749085da77366298d61f926b1cbd2e",
-          "bytes": 2338,
-          "changelog": "Manifesto + correção online",
-          "criadoEm": "2026-12-02T01:10:56.402Z"
+          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-02T01:33:37Z"
         }
       ]
     },
     "250400": {
-      "title": "How to Survive",
-      "installDir": "AppID 250400",
+      "title": "How to Survive — online v20261201-2235",
+      "installDir": "",
       "fixes": [
         {
-          "versao": "20261201-2235",
+          "versao": "v20261201-2235",
           "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261201-2235/fix-250400-v20261201-2235-8306a8.zip",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261201-2235/fix-250400-v20261201-2235-365c4d.zip",
           "sha256": "17678314c89d9313138ba99914da422a7d5d229697f503584c6c9245f65e0500",
           "bytes": 1568,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:36:37.715Z"
-        },
-        {
-          "versao": "20261202",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261202/fix-250400-v20261202-625937.zip",
-          "sha256": "17678314c89d9313138ba99914da422a7d5d229697f503584c6c9245f65e0500",
-          "bytes": 1568,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:33:37.925Z"
-        },
-        {
-          "versao": "20261201-2217",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261201-2217/fix-250400-v20261201-2217-970134.zip",
-          "sha256": "17678314c89d9313138ba99914da422a7d5d229697f503584c6c9245f65e0500",
-          "bytes": 1568,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:18:16.833Z"
-        },
-        {
-          "versao": "20261201-2215",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261201-2215/fix-250400-v20261201-2215-501d16.zip",
-          "sha256": "17678314c89d9313138ba99914da422a7d5d229697f503584c6c9245f65e0500",
-          "bytes": 1568,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:15:53.996Z"
+          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-02T01:35:19Z"
         }
       ]
     },
     "1091500": {
-      "title": "Cyberpunk 2077",
-      "installDir": "AppID 1091500",
+      "title": "Cyberpunk 2077 — online v20261201-2232",
+      "installDir": "",
       "fixes": [
         {
-          "versao": "20261201-2232",
+          "versao": "v20261201-2232",
           "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1091500-v20261201-2232/fix-1091500-v20261201-2232-fb229b.zip",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1091500-v20261201-2232/fix-1091500-v20261201-2232-145a81.zip",
           "sha256": "30cc8d9c665ab70a1d6e661efed49d2946f2c92ca71fb3efbbcd21de18f2c7b1",
           "bytes": 3903,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:33:21.783Z"
-        },
-        {
-          "versao": "20261201b",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1091500-v20261201b/fix-1091500-v20261201b-b8a8a2.zip",
-          "sha256": "30cc8d9c665ab70a1d6e661efed49d2946f2c92ca71fb3efbbcd21de18f2c7b1",
-          "bytes": 3903,
-          "changelog": "Correcao-online-Cyberpunk",
-          "criadoEm": "2026-12-02T01:09:35.077Z"
+          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-02T01:31:35Z"
         }
       ]
     },
     "1517290": {
-      "title": "Battlefield™ 2042",
-      "installDir": "Battlefield™ 2042",
+      "title": "Battlefield™ 2042 — online v20261201-2223",
+      "installDir": "",
       "fixes": [
         {
-          "versao": "20261201-2223",
+          "versao": "v20261201-2223",
           "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1517290-v20261201-2223/fix-1517290-v20261201-2223-7a1784.zip",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1517290-v20261201-2223/fix-1517290-v20261201-2223-14d0a8.zip",
           "sha256": "c7a16e971e87058d364e44ce64ca7f5d9ecea426e1459a8b0025b568f62072cf",
           "bytes": 2132,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:24:47.990Z"
+          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-02T01:18:16Z"
         }
       ]
     },
     "3241660": {
-      "title": "R.E.P.O.",
-      "installDir": "3241660",
+      "title": "R.E.P.O. — online v20261201-2208",
+      "installDir": "",
       "fixes": [
         {
-          "versao": "20261201-2208",
+          "versao": "v20261201-2208",
           "tipo": "online",
           "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3241660-v20261201-2208/fix-3241660-v20261201-2208-e58572.zip",
           "sha256": "652316d01aaf81fedbc7ffa4f8e3a2827593acbe6367484e43c5ab2a5af1f13b",
           "bytes": 501,
-          "changelog": "Manifesto + correção online",
-          "criadoEm": "2026-12-02T01:09:14.985Z"
+          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-01T23:27:05Z"
         }
       ]
     },
     "4001890": {
-      "title": "How to Fish",
-      "installDir": "How to Fish",
+      "title": "How to Fish — bypass v20261201-2234",
+      "installDir": "",
       "fixes": [
         {
-          "versao": "20261201-2234",
-          "tipo": "bypass",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4001890-v20261201-2234/fix-4001890-v20261201-2234-2a6408.zip",
+          "versao": "v20261201-2234",
+          "tipo": "online",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4001890-v20261201-2234/fix-4001890-v20261201-2234-e8aed8.zip",
           "sha256": "fbf45852fa7a135946f996979540263cfe0d6425a12b72fae594488419d7245a",
           "bytes": 11762150,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:35:12.150Z"
-        },
-        {
-          "versao": "20261201-2230",
-          "tipo": "bypass",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4001890-v20261201-2230/fix-4001890-v20261201-2230-7cf2c3.zip",
-          "sha256": "56c99fbbc1d9c57a08844424dc247227fd3272c3dbba07f5ad3b2f6ac739e43c",
-          "bytes": 11762150,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:31:36.187Z"
-        },
-        {
-          "versao": "1.0.0",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4001890-v1.0.0/fix-4001890-v1.0.0-9f6a92.zip",
-          "sha256": "a79cb8e98406935703fe5e3589d869ba53f3732c4dc0ed8f54241e7fd8b1ca7d",
-          "bytes": 11762381,
-          "changelog": "Correção online - Build 25604825",
-          "criadoEm": "2026-12-01T23:27:05.655Z"
+          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-02T01:35:02Z"
         }
       ]
     }
