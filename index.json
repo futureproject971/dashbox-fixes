@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T01:15:54.293Z",
+  "updatedAt": "2026-12-02T01:18:15.684Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -21,6 +21,15 @@
       "title": "How to Survive",
       "installDir": "AppID 250400",
       "fixes": [
+        {
+          "versao": "20261201-2217",
+          "tipo": "online",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261201-2217/fix-250400-v20261201-2217-36f44f.zip",
+          "sha256": "17678314c89d9313138ba99914da422a7d5d229697f503584c6c9245f65e0500",
+          "bytes": 1568,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-02T01:18:15.368Z"
+        },
         {
           "versao": "20261201-2215",
           "tipo": "online",
