@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T01:09:35.385Z",
+  "updatedAt": "2026-12-02T01:10:56.699Z",
   "games": {
+    "40100": {
+      "title": "Supreme Commander 2",
+      "installDir": "AppID 40100",
+      "fixes": [
+        {
+          "versao": "20261201-2210",
+          "tipo": "online",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-40100-v20261201-2210/fix-40100-v20261201-2210-997495.zip",
+          "sha256": "2e594b9a88d36f1230cd7f0d5f2d0c7b1c749085da77366298d61f926b1cbd2e",
+          "bytes": 2338,
+          "changelog": "Manifesto + correção online",
+          "criadoEm": "2026-12-02T01:10:56.402Z"
+        }
+      ]
+    },
     "1091500": {
       "title": "Cyberpunk 2077",
       "installDir": "AppID 1091500",
