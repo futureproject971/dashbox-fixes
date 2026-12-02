@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T23:27:05.984Z",
+  "updatedAt": "2026-12-02T01:09:15.330Z",
   "games": {
+    "3241660": {
+      "title": "R.E.P.O.",
+      "installDir": "3241660",
+      "fixes": [
+        {
+          "versao": "20261201-2208",
+          "tipo": "online",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3241660-v20261201-2208/fix-3241660-v20261201-2208-e58572.zip",
+          "sha256": "652316d01aaf81fedbc7ffa4f8e3a2827593acbe6367484e43c5ab2a5af1f13b",
+          "bytes": 501,
+          "changelog": "Manifesto + correção online",
+          "criadoEm": "2026-12-02T01:09:14.985Z"
+        }
+      ]
+    },
     "4001890": {
       "title": "How to Fish",
       "installDir": "How to Fish",
