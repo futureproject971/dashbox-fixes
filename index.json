@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T01:15:52.512Z",
+  "updatedAt": "2026-12-02T01:15:54.293Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -24,11 +24,11 @@
         {
           "versao": "20261201-2215",
           "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261201-2215/fix-250400-v20261201-2215-fd0405.zip",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261201-2215/fix-250400-v20261201-2215-501d16.zip",
           "sha256": "17678314c89d9313138ba99914da422a7d5d229697f503584c6c9245f65e0500",
           "bytes": 1568,
           "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:15:51.737Z"
+          "criadoEm": "2026-12-02T01:15:53.996Z"
         }
       ]
     },
