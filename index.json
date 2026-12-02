@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T01:09:15.330Z",
+  "updatedAt": "2026-12-02T01:09:35.385Z",
   "games": {
+    "1091500": {
+      "title": "Cyberpunk 2077",
+      "installDir": "AppID 1091500",
+      "fixes": [
+        {
+          "versao": "20261201b",
+          "tipo": "online",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1091500-v20261201b/fix-1091500-v20261201b-b8a8a2.zip",
+          "sha256": "30cc8d9c665ab70a1d6e661efed49d2946f2c92ca71fb3efbbcd21de18f2c7b1",
+          "bytes": 3903,
+          "changelog": "Correcao-online-Cyberpunk",
+          "criadoEm": "2026-12-02T01:09:35.077Z"
+        }
+      ]
+    },
     "3241660": {
       "title": "R.E.P.O.",
       "installDir": "3241660",
