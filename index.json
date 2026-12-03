@@ -1,11 +1,23 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T05:13:07.174Z",
+  "updatedAt": "2026-12-03T05:14:14.574Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
-      "installDir": "AppID 40100",
+      "installDir": "Supreme Commander 2",
       "fixes": [
+        {
+          "appid": "40100",
+          "title": "Supreme Commander 2",
+          "installDir": "Supreme Commander 2",
+          "tipo": "online",
+          "versao": "20261203-0213",
+          "sha256": "aa303a1f26dbd4ee7d9bf8371ab0fb0b589f2e1bc8932581186e0d414c285a1d",
+          "bytes": 683782,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-03T05:14:11.055Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-40100-v20261203-0213/fix-40100-v20261203-0213-44a5df.zip"
+        },
         {
           "versao": "20261201-2321",
           "tipo": "online",
