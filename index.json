@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T04:56:43.277Z",
+  "updatedAt": "2026-12-03T04:58:02.676Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -23,6 +23,24 @@
           "bytes": 2338,
           "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
           "criadoEm": "2026-12-02T01:33:37Z"
+        }
+      ]
+    },
+    "220240": {
+      "title": "Far Cry 3",
+      "installDir": "Far Cry 3",
+      "fixes": [
+        {
+          "appid": "220240",
+          "title": "Far Cry 3",
+          "installDir": "Far Cry 3",
+          "tipo": "online",
+          "versao": "20261203-0157",
+          "sha256": "7a07d462c56aea39e2b76340be4e46912a60e29ec7c73ceacd6c7e44f4aaf183",
+          "bytes": 4292491,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-03T04:57:59.649Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-220240-v20261203-0157/fix-220240-v20261203-0157-b95231.zip"
         }
       ]
     },
