@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T06:08:55.944Z",
+  "updatedAt": "2026-12-03T23:37:09.156Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -206,6 +206,24 @@
           "bytes": 11762150,
           "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
           "criadoEm": "2026-12-02T01:35:02Z"
+        }
+      ]
+    },
+    "4704690": {
+      "title": "MECCHA CHAMELEON",
+      "installDir": "MECCHA CHAMELEON",
+      "fixes": [
+        {
+          "appid": "4704690",
+          "title": "MECCHA CHAMELEON",
+          "installDir": "MECCHA CHAMELEON",
+          "tipo": "online",
+          "versao": "20261203-2037",
+          "sha256": "00bde2e8f23825f5a7b4f30bdd0b7f70adcc2c442c8ca4d60aad095f57c1ee18",
+          "bytes": 143056,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-03T23:37:05.492Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4704690-v20261203-2037/fix-4704690-v20261203-2037-cfb98f.zip"
         }
       ]
     }
