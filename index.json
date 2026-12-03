@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T04:58:02.676Z",
+  "updatedAt": "2026-12-03T05:13:07.174Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -143,6 +143,24 @@
           "bytes": 501,
           "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
           "criadoEm": "2026-12-01T23:27:05Z"
+        }
+      ]
+    },
+    "3527290": {
+      "title": "PEAK",
+      "installDir": "PEAK",
+      "fixes": [
+        {
+          "appid": "3527290",
+          "title": "PEAK",
+          "installDir": "PEAK",
+          "tipo": "online",
+          "versao": "20261203-0212",
+          "sha256": "842f92fa9fe364199520383018230ab7a783d3b647c9a71ac504c8f792dea154",
+          "bytes": 557761,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-03T05:13:03.851Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3527290-v20261203-0212/fix-3527290-v20261203-0212-60c914.zip"
         }
       ]
     },
