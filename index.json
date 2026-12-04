@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T23:37:09.156Z",
+  "updatedAt": "2026-12-04T01:35:52.571Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -158,6 +158,24 @@
           "bytes": 2132,
           "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
           "criadoEm": "2026-12-02T01:18:16Z"
+        }
+      ]
+    },
+    "3168600": {
+      "title": "Among Us 3D",
+      "installDir": "Among Us 3D",
+      "fixes": [
+        {
+          "appid": "3168600",
+          "title": "Among Us 3D",
+          "installDir": "Among Us 3D",
+          "tipo": "online",
+          "versao": "20261203-2235",
+          "sha256": "4dd82691489faeb4e7b5a9f4ae1853e4a79408a067704e4823b35966cf117edc",
+          "bytes": 29133,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-04T01:35:49.761Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3168600-v20261203-2235/fix-3168600-v20261203-2235-97ea6c.zip"
         }
       ]
     },
