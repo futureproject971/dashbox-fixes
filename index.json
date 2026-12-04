@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T14:44:43.397Z",
+  "updatedAt": "2026-12-04T20:33:17.562Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -89,6 +89,24 @@
           "bytes": 1568,
           "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
           "criadoEm": "2026-12-02T01:35:19Z"
+        }
+      ]
+    },
+    "292030": {
+      "title": "The Witcher 3: Wild Hunt — Remastered",
+      "installDir": "The Witcher 3 Wild Hunt — Remastered",
+      "fixes": [
+        {
+          "appid": "292030",
+          "title": "The Witcher 3: Wild Hunt — Remastered",
+          "installDir": "The Witcher 3 Wild Hunt — Remastered",
+          "tipo": "online",
+          "versao": "20261204-1733",
+          "sha256": "52535a090ebe4ef83997518990500a3fc33cda898914f89b449335cdecba89fe",
+          "bytes": 3652716,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-04T20:33:14.152Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-292030-v20261204-1733/fix-292030-v20261204-1733-05daa2.zip"
         }
       ]
     },
