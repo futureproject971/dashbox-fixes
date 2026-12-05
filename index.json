@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T20:33:17.562Z",
+  "updatedAt": "2026-12-05T02:57:39.510Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -125,6 +125,24 @@
           "changelog": "Correção de compatibilidade e desempenho do jogo",
           "criadoEm": "2026-12-03T06:08:53.151Z",
           "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-945360-v20261203-0308/fix-945360-v20261203-0308-c4ae0c.zip"
+        }
+      ]
+    },
+    "990080": {
+      "title": "Hogwarts Legacy",
+      "installDir": "Hogwarts Legacy",
+      "fixes": [
+        {
+          "appid": "990080",
+          "title": "Hogwarts Legacy",
+          "installDir": "Hogwarts Legacy",
+          "tipo": "online",
+          "versao": "20261204-2357",
+          "sha256": "3df247e6b2f96a63f9ec9f25a3297ed59cdee037f45f19be9d5368f37df7be92",
+          "bytes": 3126112,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-05T02:57:35.820Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-990080-v20261204-2357/fix-990080-v20261204-2357-1e0781.zip"
         }
       ]
     },
