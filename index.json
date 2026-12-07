@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T02:57:39.510Z",
+  "updatedAt": "2026-12-07T16:13:41.395Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -212,6 +212,24 @@
           "bytes": 2132,
           "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
           "criadoEm": "2026-12-02T01:18:16Z"
+        }
+      ]
+    },
+    "2668510": {
+      "title": "Red Dead Redemption",
+      "installDir": "Red Dead Redemption",
+      "fixes": [
+        {
+          "appid": "2668510",
+          "title": "Red Dead Redemption",
+          "installDir": "Red Dead Redemption",
+          "tipo": "online",
+          "versao": "20261207-1313",
+          "sha256": "59a6a9cd341117534706bb3ba5fba2af67132e0e2ca91e0bc8a7d1fe9efdfb7e",
+          "bytes": 671502,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-07T16:13:38.455Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2668510-v20261207-1313/fix-2668510-v20261207-1313-1b2aa5.zip"
         }
       ]
     },
