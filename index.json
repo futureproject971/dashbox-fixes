@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T22:18:14.838Z",
+  "updatedAt": "2026-12-14T22:18:26.349Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -272,6 +272,18 @@
           "title": "Neon White",
           "installDir": "Neon White",
           "tipo": "base",
+          "versao": "20261214-1918",
+          "sha256": "dacd016b6b2ab618dbff69ee96a02fb93bf31ecd88c4fe3e049d1c2de01c81b5",
+          "bytes": 296657,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-14T22:18:23.938Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-1918/base-1533420-v20261214-1918-4d4d97.zip"
+        },
+        {
+          "appid": "1533420",
+          "title": "Neon White",
+          "installDir": "Neon White",
+          "tipo": "base",
           "versao": "20261214-1917",
           "sha256": "d6175e6d333646b052a1b01c8bffac68e42901dc6fe07df8d74b542c7ba7b620",
           "bytes": 296657,
@@ -292,12 +304,12 @@
           "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-1914/base-1533420-v20261214-1914-d3482e.zip"
         }
       ],
-      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-1917/base-1533420-v20261214-1917-232bb7.zip",
-      "baseSha256": "d6175e6d333646b052a1b01c8bffac68e42901dc6fe07df8d74b542c7ba7b620",
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-1918/base-1533420-v20261214-1918-4d4d97.zip",
+      "baseSha256": "dacd016b6b2ab618dbff69ee96a02fb93bf31ecd88c4fe3e049d1c2de01c81b5",
       "baseBytes": 296657,
       "baseSource": "hubcap",
       "manifestCount": 3,
-      "baseUpdatedAt": "2026-12-14T22:17:54.813Z"
+      "baseUpdatedAt": "2026-12-14T22:18:23.938Z"
     },
     "2668510": {
       "title": "Red Dead Redemption",
