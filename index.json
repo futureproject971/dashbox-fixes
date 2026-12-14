@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T22:17:39.014Z",
+  "updatedAt": "2026-12-14T22:17:48.292Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -210,11 +210,11 @@
           "installDir": "GUILTY GEAR -STRIVE-",
           "tipo": "base",
           "versao": "20261214-1917",
-          "sha256": "cf1e98774ea69d3ff141ad8b2bb2790e26fc382a88002320b88a565b00a8003f",
+          "sha256": "3a5b18df7312cef15d25732b921f44faf6b7b9f06cbf5323d62d59314255a012",
           "bytes": 1212820,
           "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
-          "criadoEm": "2026-12-14T22:17:36.079Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-1917/base-1384160-v20261214-1917-1a9dbe.zip"
+          "criadoEm": "2026-12-14T22:17:45.979Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-1917/base-1384160-v20261214-1917-548b1c.zip"
         },
         {
           "appid": "1384160",
@@ -229,12 +229,12 @@
           "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-1914/base-1384160-v20261214-1914-05a391.zip"
         }
       ],
-      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-1917/base-1384160-v20261214-1917-1a9dbe.zip",
-      "baseSha256": "cf1e98774ea69d3ff141ad8b2bb2790e26fc382a88002320b88a565b00a8003f",
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-1917/base-1384160-v20261214-1917-548b1c.zip",
+      "baseSha256": "3a5b18df7312cef15d25732b921f44faf6b7b9f06cbf5323d62d59314255a012",
       "baseBytes": 1212820,
       "baseSource": "hubcap",
       "manifestCount": 4,
-      "baseUpdatedAt": "2026-12-14T22:17:36.079Z"
+      "baseUpdatedAt": "2026-12-14T22:17:45.979Z"
     },
     "1517290": {
       "title": "Battlefield™ 2042 — online v20261201-2223",
