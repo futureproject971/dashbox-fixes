@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T22:18:26.349Z",
+  "updatedAt": "2026-12-14T22:38:44.623Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -310,6 +310,30 @@
       "baseSource": "hubcap",
       "manifestCount": 3,
       "baseUpdatedAt": "2026-12-14T22:18:23.938Z"
+    },
+    "2483190": {
+      "title": "Forza Horizon 6",
+      "installDir": "Forza Horizon 6",
+      "fixes": [
+        {
+          "appid": "2483190",
+          "title": "Forza Horizon 6",
+          "installDir": "Forza Horizon 6",
+          "tipo": "base",
+          "versao": "20261214-1938",
+          "sha256": "5e6242160bf78af8f7aa1fb77e869e0b2c85177c7227c558dabc3f1c2da8d5aa",
+          "bytes": 6715906,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-14T22:38:41.069Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2483190-v20261214-1938/base-2483190-v20261214-1938-f98415.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2483190-v20261214-1938/base-2483190-v20261214-1938-f98415.zip",
+      "baseSha256": "5e6242160bf78af8f7aa1fb77e869e0b2c85177c7227c558dabc3f1c2da8d5aa",
+      "baseBytes": 6715906,
+      "baseSource": "luie",
+      "manifestCount": 3,
+      "baseUpdatedAt": "2026-12-14T22:38:41.069Z"
     },
     "2668510": {
       "title": "Red Dead Redemption",
