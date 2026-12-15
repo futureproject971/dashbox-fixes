@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:13:41.561Z",
+  "updatedAt": "2026-12-15T03:13:56.615Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -401,20 +401,20 @@
           "title": "Forza Horizon 6",
           "installDir": "Forza Horizon 6",
           "tipo": "base",
-          "versao": "20261214-1938",
-          "sha256": "5e6242160bf78af8f7aa1fb77e869e0b2c85177c7227c558dabc3f1c2da8d5aa",
-          "bytes": 6715906,
+          "versao": "20261215-0013",
+          "sha256": "d5d209e0f97448103fa4a5889446e258d8f7a3399abb6ea32c9457f5792f3560",
+          "bytes": 6700195,
           "changelog": "Pacote base Steam (luie) gerado pelo Worker",
-          "criadoEm": "2026-12-14T22:38:41.069Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2483190-v20261214-1938/base-2483190-v20261214-1938-f98415.zip"
+          "criadoEm": "2026-12-15T03:13:53.020Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2483190-v20261215-0013/base-2483190-v20261215-0013-487bea.zip"
         }
       ],
-      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2483190-v20261214-1938/base-2483190-v20261214-1938-f98415.zip",
-      "baseSha256": "5e6242160bf78af8f7aa1fb77e869e0b2c85177c7227c558dabc3f1c2da8d5aa",
-      "baseBytes": 6715906,
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2483190-v20261215-0013/base-2483190-v20261215-0013-487bea.zip",
+      "baseSha256": "d5d209e0f97448103fa4a5889446e258d8f7a3399abb6ea32c9457f5792f3560",
+      "baseBytes": 6700195,
       "baseSource": "luie",
-      "manifestCount": 3,
-      "baseUpdatedAt": "2026-12-14T22:38:41.069Z"
+      "manifestCount": 1,
+      "baseUpdatedAt": "2026-12-15T03:13:53.020Z"
     },
     "2651280": {
       "title": "Marvel's Spider-Man 2",
