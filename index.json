@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T22:47:21.925Z",
+  "updatedAt": "2026-12-15T01:44:24.469Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -334,6 +334,30 @@
       "baseSource": "luie",
       "manifestCount": 3,
       "baseUpdatedAt": "2026-12-14T22:38:41.069Z"
+    },
+    "2651280": {
+      "title": "Marvel's Spider-Man 2",
+      "installDir": "Marvel's Spider-Man 2",
+      "fixes": [
+        {
+          "appid": "2651280",
+          "title": "Marvel's Spider-Man 2",
+          "installDir": "Marvel's Spider-Man 2",
+          "tipo": "base",
+          "versao": "20261214-2244",
+          "sha256": "f22c23c9e9f37022e7de527e59b3807d701a288a43ef60342f470c4e24655aaa",
+          "bytes": 4739706,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-15T01:44:21.750Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2651280-v20261214-2244/base-2651280-v20261214-2244-852eb7.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2651280-v20261214-2244/base-2651280-v20261214-2244-852eb7.zip",
+      "baseSha256": "f22c23c9e9f37022e7de527e59b3807d701a288a43ef60342f470c4e24655aaa",
+      "baseBytes": 4739706,
+      "baseSource": "hubcap",
+      "manifestCount": 16,
+      "baseUpdatedAt": "2026-12-15T01:44:21.750Z"
     },
     "2668510": {
       "title": "Red Dead Redemption",
