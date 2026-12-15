@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:15:20.569Z",
+  "updatedAt": "2026-12-15T03:15:29.640Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -382,18 +382,27 @@
     },
     "3241660": {
       "title": "R.E.P.O. — online v20261201-2208",
-      "installDir": "",
+      "installDir": "R.E.P.O. — online v20261201-2208",
       "fixes": [
         {
-          "versao": "v20261201-2208",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3241660-v20261201-2208/fix-3241660-v20261201-2208-e58572.zip",
-          "sha256": "652316d01aaf81fedbc7ffa4f8e3a2827593acbe6367484e43c5ab2a5af1f13b",
-          "bytes": 501,
-          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-01T23:27:05Z"
+          "appid": "3241660",
+          "title": "R.E.P.O. — online v20261201-2208",
+          "installDir": "R.E.P.O. — online v20261201-2208",
+          "tipo": "base",
+          "versao": "20261215-0015",
+          "sha256": "3c262e8befda0426f5228eb7763d234359a46c92adceea476b51aa0fe673ec85",
+          "bytes": 153650,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:15:26.774Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3241660-v20261215-0015/base-3241660-v20261215-0015-4e5e39.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3241660-v20261215-0015/base-3241660-v20261215-0015-4e5e39.zip",
+      "baseSha256": "3c262e8befda0426f5228eb7763d234359a46c92adceea476b51aa0fe673ec85",
+      "baseBytes": 153650,
+      "baseSource": "luie",
+      "manifestCount": 1,
+      "baseUpdatedAt": "2026-12-15T03:15:26.774Z"
     },
     "3527290": {
       "title": "PEAK",
