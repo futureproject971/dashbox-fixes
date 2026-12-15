@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:14:29.131Z",
+  "updatedAt": "2026-12-15T03:14:37.813Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -70,33 +70,21 @@
           "appid": "250400",
           "title": "How to Survive",
           "installDir": "How to Survive",
-          "tipo": "online",
-          "versao": "20261203-0156",
-          "sha256": "11b409a207ee4b333dcdb27b762fde85b56a3acc1e65dc25f13f3de6fb812e2a",
-          "bytes": 568025,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-03T04:56:40.376Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261203-0156/fix-250400-v20261203-0156-896d2a.zip"
-        },
-        {
-          "versao": "20261201-2250",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261201-2250/fix-250400-v20261201-2250-64dbad.zip",
-          "sha256": "17678314c89d9313138ba99914da422a7d5d229697f503584c6c9245f65e0500",
-          "bytes": 1568,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:51:35.272Z"
-        },
-        {
-          "versao": "v20261201-2235",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261201-2235/fix-250400-v20261201-2235-365c4d.zip",
-          "sha256": "17678314c89d9313138ba99914da422a7d5d229697f503584c6c9245f65e0500",
-          "bytes": 1568,
-          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:35:19Z"
+          "tipo": "base",
+          "versao": "20261215-0014",
+          "sha256": "312b6d186d179eb921ad05d442fffe27d9a341e6377b9481ede6cb2025a4f0a3",
+          "bytes": 16262,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:14:35.481Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261215-0014/base-250400-v20261215-0014-3daea8.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-250400-v20261215-0014/base-250400-v20261215-0014-3daea8.zip",
+      "baseSha256": "312b6d186d179eb921ad05d442fffe27d9a341e6377b9481ede6cb2025a4f0a3",
+      "baseBytes": 16262,
+      "baseSource": "luie",
+      "manifestCount": 2,
+      "baseUpdatedAt": "2026-12-15T03:14:35.481Z"
     },
     "292030": {
       "title": "The Witcher 3: Wild Hunt — Remastered",
