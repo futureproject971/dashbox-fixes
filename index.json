@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T01:44:24.469Z",
+  "updatedAt": "2026-12-15T02:16:13.583Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -310,6 +310,30 @@
       "baseSource": "hubcap",
       "manifestCount": 3,
       "baseUpdatedAt": "2026-12-14T22:18:23.938Z"
+    },
+    "1817070": {
+      "title": "Marvel’s Spider-Man Remastered",
+      "installDir": "Marvel’s Spider-Man Remastered",
+      "fixes": [
+        {
+          "appid": "1817070",
+          "title": "Marvel’s Spider-Man Remastered",
+          "installDir": "Marvel’s Spider-Man Remastered",
+          "tipo": "base",
+          "versao": "20261214-2316",
+          "sha256": "0a5d25ffb74f4165c2dcd38c1636a5debea715af561fa377025ca22e2e8ff21c",
+          "bytes": 2717286,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-15T02:16:10.640Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1817070-v20261214-2316/base-1817070-v20261214-2316-b13c62.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1817070-v20261214-2316/base-1817070-v20261214-2316-b13c62.zip",
+      "baseSha256": "0a5d25ffb74f4165c2dcd38c1636a5debea715af561fa377025ca22e2e8ff21c",
+      "baseBytes": 2717286,
+      "baseSource": "hubcap",
+      "manifestCount": 15,
+      "baseUpdatedAt": "2026-12-15T02:16:10.640Z"
     },
     "2483190": {
       "title": "Forza Horizon 6",
