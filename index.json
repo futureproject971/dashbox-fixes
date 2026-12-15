@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:15:04.553Z",
+  "updatedAt": "2026-12-15T03:15:11.744Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -251,68 +251,20 @@
           "title": "Neon White",
           "installDir": "Neon White",
           "tipo": "base",
-          "versao": "20261214-2319",
-          "sha256": "b567c962a45ec046f2d74e478e86b4a1f79fa204766cc1ec896913f6c20f91ba",
+          "versao": "20261215-0015",
+          "sha256": "adf1e61d26301718020ca86c0d436c36cb5d34f570593088a9d5442852c00710",
           "bytes": 296657,
-          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
-          "criadoEm": "2026-12-15T02:19:15.928Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-2319/base-1533420-v20261214-2319-f6dd65.zip"
-        },
-        {
-          "appid": "1533420",
-          "title": "Neon White",
-          "installDir": "Neon White",
-          "tipo": "base",
-          "versao": "20261214-2318",
-          "sha256": "f542baa41eaa6954b6bde3a764c9449e5d3291831b6e657d8a4a0bd12aa5fccf",
-          "bytes": 296657,
-          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
-          "criadoEm": "2026-12-15T02:18:44.573Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-2318/base-1533420-v20261214-2318-651344.zip"
-        },
-        {
-          "appid": "1533420",
-          "title": "Neon White",
-          "installDir": "Neon White",
-          "tipo": "base",
-          "versao": "20261214-1918",
-          "sha256": "dacd016b6b2ab618dbff69ee96a02fb93bf31ecd88c4fe3e049d1c2de01c81b5",
-          "bytes": 296657,
-          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
-          "criadoEm": "2026-12-14T22:18:23.938Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-1918/base-1533420-v20261214-1918-4d4d97.zip"
-        },
-        {
-          "appid": "1533420",
-          "title": "Neon White",
-          "installDir": "Neon White",
-          "tipo": "base",
-          "versao": "20261214-1917",
-          "sha256": "d6175e6d333646b052a1b01c8bffac68e42901dc6fe07df8d74b542c7ba7b620",
-          "bytes": 296657,
-          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
-          "criadoEm": "2026-12-14T22:17:54.813Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-1917/base-1533420-v20261214-1917-232bb7.zip"
-        },
-        {
-          "appid": "1533420",
-          "title": "Neon White",
-          "installDir": "Neon White",
-          "tipo": "base",
-          "versao": "20261214-1914",
-          "sha256": "1116f030d8e30d079b65c8e577d1d34c2cad35ff0ffaf1a02e40fc1a3f5ca8f0",
-          "bytes": 296657,
-          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
-          "criadoEm": "2026-12-14T22:14:53.009Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-1914/base-1533420-v20261214-1914-d3482e.zip"
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:15:09.040Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261215-0015/base-1533420-v20261215-0015-c41a18.zip"
         }
       ],
-      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-2319/base-1533420-v20261214-2319-f6dd65.zip",
-      "baseSha256": "b567c962a45ec046f2d74e478e86b4a1f79fa204766cc1ec896913f6c20f91ba",
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261215-0015/base-1533420-v20261215-0015-c41a18.zip",
+      "baseSha256": "adf1e61d26301718020ca86c0d436c36cb5d34f570593088a9d5442852c00710",
       "baseBytes": 296657,
-      "baseSource": "hubcap",
+      "baseSource": "luie",
       "manifestCount": 3,
-      "baseUpdatedAt": "2026-12-15T02:19:15.928Z"
+      "baseUpdatedAt": "2026-12-15T03:15:09.040Z"
     },
     "1817070": {
       "title": "Marvel’s Spider-Man Remastered",
