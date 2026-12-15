@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:13:08.021Z",
+  "updatedAt": "2026-12-15T03:13:15.586Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -542,20 +542,20 @@
           "title": "BOOST VECTOR EX",
           "installDir": "BOOST VECTOR EX",
           "tipo": "base",
-          "versao": "20261214-1947",
-          "sha256": "d36b0a2f0f4d2da90af1783859b3a852866e6b04117ad3c3ed240ac8d35132bf",
-          "bytes": 379174,
-          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
-          "criadoEm": "2026-12-14T22:47:19.726Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3832030-v20261214-1947/base-3832030-v20261214-1947-8e2bff.zip"
+          "versao": "20261215-0013",
+          "sha256": "8b5fbe6fcbd93a9b9c6b0dd7565f566b645ddbc5dac945d86f31bbb3abc38d75",
+          "bytes": 379172,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:13:13.333Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3832030-v20261215-0013/base-3832030-v20261215-0013-30a3d4.zip"
         }
       ],
-      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3832030-v20261214-1947/base-3832030-v20261214-1947-8e2bff.zip",
-      "baseSha256": "d36b0a2f0f4d2da90af1783859b3a852866e6b04117ad3c3ed240ac8d35132bf",
-      "baseBytes": 379174,
-      "baseSource": "luie",
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3832030-v20261215-0013/base-3832030-v20261215-0013-30a3d4.zip",
+      "baseSha256": "8b5fbe6fcbd93a9b9c6b0dd7565f566b645ddbc5dac945d86f31bbb3abc38d75",
+      "baseBytes": 379172,
+      "baseSource": "hubcap",
       "manifestCount": 3,
-      "baseUpdatedAt": "2026-12-14T22:47:19.726Z"
+      "baseUpdatedAt": "2026-12-15T03:13:13.333Z"
     },
     "4001890": {
       "title": "How to Fish — bypass v20261201-2234",
