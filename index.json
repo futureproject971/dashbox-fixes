@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:15:11.744Z",
+  "updatedAt": "2026-12-15T03:15:20.569Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -403,15 +403,21 @@
           "appid": "3527290",
           "title": "PEAK",
           "installDir": "PEAK",
-          "tipo": "online",
-          "versao": "20261203-0212",
-          "sha256": "842f92fa9fe364199520383018230ab7a783d3b647c9a71ac504c8f792dea154",
-          "bytes": 557761,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-03T05:13:03.851Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3527290-v20261203-0212/fix-3527290-v20261203-0212-60c914.zip"
+          "tipo": "base",
+          "versao": "20261215-0015",
+          "sha256": "b9bf117bd5c0cbeb0276ac60a309b07c313925571ed654eb63f6c965d89d5c7c",
+          "bytes": 556541,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:15:17.856Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3527290-v20261215-0015/base-3527290-v20261215-0015-9bceb4.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3527290-v20261215-0015/base-3527290-v20261215-0015-9bceb4.zip",
+      "baseSha256": "b9bf117bd5c0cbeb0276ac60a309b07c313925571ed654eb63f6c965d89d5c7c",
+      "baseBytes": 556541,
+      "baseSource": "luie",
+      "manifestCount": 1,
+      "baseUpdatedAt": "2026-12-15T03:15:17.856Z"
     },
     "3832030": {
       "title": "BOOST VECTOR EX",
