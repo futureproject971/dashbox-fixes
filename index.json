@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:14:18.056Z",
+  "updatedAt": "2026-12-15T03:14:29.131Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -511,18 +511,27 @@
     },
     "4001890": {
       "title": "How to Fish — bypass v20261201-2234",
-      "installDir": "",
+      "installDir": "How to Fish",
       "fixes": [
         {
-          "versao": "v20261201-2234",
+          "appid": "4001890",
+          "title": "How to Fish — bypass v20261201-2234",
+          "installDir": "How to Fish",
           "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4001890-v20261201-2234/fix-4001890-v20261201-2234-e8aed8.zip",
-          "sha256": "fbf45852fa7a135946f996979540263cfe0d6425a12b72fae594488419d7245a",
-          "bytes": 11762150,
-          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:35:02Z"
+          "versao": "20261215-0014",
+          "sha256": "5a681d92f31b61fc69e37f6148ec7967156fe796c57181607492a36a6dab204e",
+          "bytes": 11961421,
+          "changelog": "Correção de compatibilidade e desempenho do jogo",
+          "criadoEm": "2026-12-15T03:14:25.165Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4001890-v20261215-0014/fix-4001890-v20261215-0014-201021.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4001890-v20261215-0014/base-4001890-v20261215-0014-45ce6a.zip",
+      "baseSha256": "1ee30b044f9dd916e34122d90a921ce6f62ff6aa82f76b3988679db1f9aa17d6",
+      "baseBytes": 50206,
+      "baseSource": "luie",
+      "manifestCount": 1,
+      "baseUpdatedAt": "2026-12-15T03:14:25.165Z"
     },
     "4704690": {
       "title": "MECCHA CHAMELEON",
