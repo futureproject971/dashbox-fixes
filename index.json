@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:15:39.488Z",
+  "updatedAt": "2026-12-15T03:15:47.584Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -184,15 +184,21 @@
           "appid": "1174180",
           "title": "Red Dead Redemption 2",
           "installDir": "Red Dead Redemption 2",
-          "tipo": "online",
-          "versao": "20261204-1144",
-          "sha256": "8495e1f7a2aa435e47d456381b6ebfd6b9fc54d18ba61c40ad510b00491b8e97",
-          "bytes": 4059109,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-04T14:44:40.171Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1174180-v20261204-1144/fix-1174180-v20261204-1144-9d0f8c.zip"
+          "tipo": "base",
+          "versao": "20261215-0015",
+          "sha256": "852ea97242a0c8c977df3f2bc71c7bfded318b87a17ede9c907a769fa97e1643",
+          "bytes": 16546,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:15:45.223Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1174180-v20261215-0015/base-1174180-v20261215-0015-21496a.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1174180-v20261215-0015/base-1174180-v20261215-0015-21496a.zip",
+      "baseSha256": "852ea97242a0c8c977df3f2bc71c7bfded318b87a17ede9c907a769fa97e1643",
+      "baseBytes": 16546,
+      "baseSource": "luie",
+      "manifestCount": 2,
+      "baseUpdatedAt": "2026-12-15T03:15:45.223Z"
     },
     "1384160": {
       "title": "GUILTY GEAR -STRIVE-",
