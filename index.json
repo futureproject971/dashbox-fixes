@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:15:56.402Z",
+  "updatedAt": "2026-12-15T03:16:05.555Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -82,15 +82,21 @@
           "appid": "292030",
           "title": "The Witcher 3: Wild Hunt — Remastered",
           "installDir": "The Witcher 3 Wild Hunt — Remastered",
-          "tipo": "online",
-          "versao": "20261204-1733",
-          "sha256": "52535a090ebe4ef83997518990500a3fc33cda898914f89b449335cdecba89fe",
-          "bytes": 3652716,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-04T20:33:14.152Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-292030-v20261204-1733/fix-292030-v20261204-1733-05daa2.zip"
+          "tipo": "base",
+          "versao": "20261215-0016",
+          "sha256": "55f743d40a84bbecefcfe75073db911d237534b558e343e189953404d547b658",
+          "bytes": 22343,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:16:02.227Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-292030-v20261215-0016/base-292030-v20261215-0016-4d7ec6.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-292030-v20261215-0016/base-292030-v20261215-0016-4d7ec6.zip",
+      "baseSha256": "55f743d40a84bbecefcfe75073db911d237534b558e343e189953404d547b658",
+      "baseBytes": 22343,
+      "baseSource": "luie",
+      "manifestCount": 4,
+      "baseUpdatedAt": "2026-12-15T03:16:02.227Z"
     },
     "945360": {
       "title": "Among Us",
