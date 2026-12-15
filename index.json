@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T02:18:57.237Z",
+  "updatedAt": "2026-12-15T02:19:08.035Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -209,6 +209,18 @@
           "title": "GUILTY GEAR -STRIVE-",
           "installDir": "GUILTY GEAR -STRIVE-",
           "tipo": "base",
+          "versao": "20261214-2319",
+          "sha256": "930f8d3ac6365997bb90ebf5daab32f646e70a8d99df3480a7bc399c3558a201",
+          "bytes": 1212820,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-15T02:19:04.939Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-2319/base-1384160-v20261214-2319-d249d8.zip"
+        },
+        {
+          "appid": "1384160",
+          "title": "GUILTY GEAR -STRIVE-",
+          "installDir": "GUILTY GEAR -STRIVE-",
+          "tipo": "base",
           "versao": "20261214-2318",
           "sha256": "04710b93576bd772f18a4f65c4bc72ea3720a0758c1132ccf3dc84bc89fdfbe5",
           "bytes": 1212820,
@@ -253,12 +265,12 @@
           "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-1914/base-1384160-v20261214-1914-05a391.zip"
         }
       ],
-      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-2318/base-1384160-v20261214-2318-35420c.zip",
-      "baseSha256": "04710b93576bd772f18a4f65c4bc72ea3720a0758c1132ccf3dc84bc89fdfbe5",
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-2319/base-1384160-v20261214-2319-d249d8.zip",
+      "baseSha256": "930f8d3ac6365997bb90ebf5daab32f646e70a8d99df3480a7bc399c3558a201",
       "baseBytes": 1212820,
       "baseSource": "hubcap",
       "manifestCount": 4,
-      "baseUpdatedAt": "2026-12-15T02:18:54.210Z"
+      "baseUpdatedAt": "2026-12-15T02:19:04.939Z"
     },
     "1517290": {
       "title": "Battlefield™ 2042 — online v20261201-2223",
