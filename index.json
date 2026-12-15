@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:12:58.027Z",
+  "updatedAt": "2026-12-15T03:13:08.021Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -280,18 +280,27 @@
     },
     "1517290": {
       "title": "Battlefield™ 2042 — online v20261201-2223",
-      "installDir": "",
+      "installDir": "Battlefield™ 2042 — online v20261201-2223",
       "fixes": [
         {
-          "versao": "v20261201-2223",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1517290-v20261201-2223/fix-1517290-v20261201-2223-14d0a8.zip",
-          "sha256": "c7a16e971e87058d364e44ce64ca7f5d9ecea426e1459a8b0025b568f62072cf",
-          "bytes": 2132,
-          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:18:16Z"
+          "appid": "1517290",
+          "title": "Battlefield™ 2042 — online v20261201-2223",
+          "installDir": "Battlefield™ 2042 — online v20261201-2223",
+          "tipo": "base",
+          "versao": "20261215-0013",
+          "sha256": "5732548353eba3076568c3c4242ff915666cb04b600b825bb16ef47545c10645",
+          "bytes": 4120392,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:13:04.641Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1517290-v20261215-0013/base-1517290-v20261215-0013-44e1b5.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1517290-v20261215-0013/base-1517290-v20261215-0013-44e1b5.zip",
+      "baseSha256": "5732548353eba3076568c3c4242ff915666cb04b600b825bb16ef47545c10645",
+      "baseBytes": 4120392,
+      "baseSource": "hubcap",
+      "manifestCount": 18,
+      "baseUpdatedAt": "2026-12-15T03:13:04.641Z"
     },
     "1533420": {
       "title": "Neon White",
