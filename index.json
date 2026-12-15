@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:14:06.220Z",
+  "updatedAt": "2026-12-15T03:14:18.056Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -148,15 +148,21 @@
           "appid": "990080",
           "title": "Hogwarts Legacy",
           "installDir": "Hogwarts Legacy",
-          "tipo": "online",
-          "versao": "20261204-2357",
-          "sha256": "3df247e6b2f96a63f9ec9f25a3297ed59cdee037f45f19be9d5368f37df7be92",
-          "bytes": 3126112,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-05T02:57:35.820Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-990080-v20261204-2357/fix-990080-v20261204-2357-1e0781.zip"
+          "tipo": "base",
+          "versao": "20261215-0014",
+          "sha256": "2a7f87894c3158fce0cba191cd7307cbabd11529c11892dfcfc9c818d7b12990",
+          "bytes": 22481,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:14:15.793Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-990080-v20261215-0014/base-990080-v20261215-0014-a2303c.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-990080-v20261215-0014/base-990080-v20261215-0014-a2303c.zip",
+      "baseSha256": "2a7f87894c3158fce0cba191cd7307cbabd11529c11892dfcfc9c818d7b12990",
+      "baseBytes": 22481,
+      "baseSource": "luie",
+      "manifestCount": 5,
+      "baseUpdatedAt": "2026-12-15T03:14:15.793Z"
     },
     "1091500": {
       "title": "Cyberpunk 2077",
