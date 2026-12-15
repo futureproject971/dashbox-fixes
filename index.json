@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T02:18:47.268Z",
+  "updatedAt": "2026-12-15T02:18:57.237Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -209,6 +209,18 @@
           "title": "GUILTY GEAR -STRIVE-",
           "installDir": "GUILTY GEAR -STRIVE-",
           "tipo": "base",
+          "versao": "20261214-2318",
+          "sha256": "04710b93576bd772f18a4f65c4bc72ea3720a0758c1132ccf3dc84bc89fdfbe5",
+          "bytes": 1212820,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-15T02:18:54.210Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-2318/base-1384160-v20261214-2318-35420c.zip"
+        },
+        {
+          "appid": "1384160",
+          "title": "GUILTY GEAR -STRIVE-",
+          "installDir": "GUILTY GEAR -STRIVE-",
+          "tipo": "base",
           "versao": "20261214-1918",
           "sha256": "90a5ea2b68296f2824852330fb222dad2531f5cf42fce1a46aa0df6e3ac3deb8",
           "bytes": 1197125,
@@ -241,12 +253,12 @@
           "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-1914/base-1384160-v20261214-1914-05a391.zip"
         }
       ],
-      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-1918/base-1384160-v20261214-1918-3d80d3.zip",
-      "baseSha256": "90a5ea2b68296f2824852330fb222dad2531f5cf42fce1a46aa0df6e3ac3deb8",
-      "baseBytes": 1197125,
-      "baseSource": "luie",
-      "manifestCount": 2,
-      "baseUpdatedAt": "2026-12-14T22:18:12.172Z"
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1384160-v20261214-2318/base-1384160-v20261214-2318-35420c.zip",
+      "baseSha256": "04710b93576bd772f18a4f65c4bc72ea3720a0758c1132ccf3dc84bc89fdfbe5",
+      "baseBytes": 1212820,
+      "baseSource": "hubcap",
+      "manifestCount": 4,
+      "baseUpdatedAt": "2026-12-15T02:18:54.210Z"
     },
     "1517290": {
       "title": "Battlefield™ 2042 — online v20261201-2223",
