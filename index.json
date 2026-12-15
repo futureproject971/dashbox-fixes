@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T02:19:28.243Z",
+  "updatedAt": "2026-12-15T02:21:57.092Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -416,6 +416,18 @@
           "title": "Marvel's Spider-Man 2",
           "installDir": "Marvel's Spider-Man 2",
           "tipo": "base",
+          "versao": "20261214-2321",
+          "sha256": "a9fe71350edbfab52f867bd297ec028800779e1a1dcb38db07566b1e6118535f",
+          "bytes": 4739706,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-15T02:21:53.857Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2651280-v20261214-2321/base-2651280-v20261214-2321-0960a3.zip"
+        },
+        {
+          "appid": "2651280",
+          "title": "Marvel's Spider-Man 2",
+          "installDir": "Marvel's Spider-Man 2",
+          "tipo": "base",
           "versao": "20261214-2244",
           "sha256": "f22c23c9e9f37022e7de527e59b3807d701a288a43ef60342f470c4e24655aaa",
           "bytes": 4739706,
@@ -424,12 +436,12 @@
           "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2651280-v20261214-2244/base-2651280-v20261214-2244-852eb7.zip"
         }
       ],
-      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2651280-v20261214-2244/base-2651280-v20261214-2244-852eb7.zip",
-      "baseSha256": "f22c23c9e9f37022e7de527e59b3807d701a288a43ef60342f470c4e24655aaa",
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2651280-v20261214-2321/base-2651280-v20261214-2321-0960a3.zip",
+      "baseSha256": "a9fe71350edbfab52f867bd297ec028800779e1a1dcb38db07566b1e6118535f",
       "baseBytes": 4739706,
       "baseSource": "hubcap",
       "manifestCount": 16,
-      "baseUpdatedAt": "2026-12-15T01:44:21.750Z"
+      "baseUpdatedAt": "2026-12-15T02:21:53.857Z"
     },
     "2668510": {
       "title": "Red Dead Redemption",
