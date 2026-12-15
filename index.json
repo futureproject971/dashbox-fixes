@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:14:56.371Z",
+  "updatedAt": "2026-12-15T03:15:04.553Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -517,15 +517,21 @@
           "appid": "4704690",
           "title": "MECCHA CHAMELEON",
           "installDir": "MECCHA CHAMELEON",
-          "tipo": "online",
-          "versao": "20261203-2037",
-          "sha256": "00bde2e8f23825f5a7b4f30bdd0b7f70adcc2c442c8ca4d60aad095f57c1ee18",
-          "bytes": 143056,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-03T23:37:05.492Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4704690-v20261203-2037/fix-4704690-v20261203-2037-cfb98f.zip"
+          "tipo": "base",
+          "versao": "20261215-0015",
+          "sha256": "a0eafe01de5e51bbf9fe15b1c45c3cb2101a45908d747a9caa91072a6644d537",
+          "bytes": 17591,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:15:02.397Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4704690-v20261215-0015/base-4704690-v20261215-0015-7c088b.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4704690-v20261215-0015/base-4704690-v20261215-0015-7c088b.zip",
+      "baseSha256": "a0eafe01de5e51bbf9fe15b1c45c3cb2101a45908d747a9caa91072a6644d537",
+      "baseBytes": 17591,
+      "baseSource": "luie",
+      "manifestCount": 3,
+      "baseUpdatedAt": "2026-12-15T03:15:02.397Z"
     }
   }
 }
