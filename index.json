@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:14:47.420Z",
+  "updatedAt": "2026-12-15T03:14:56.371Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -323,20 +323,20 @@
           "title": "Marvel’s Spider-Man Remastered",
           "installDir": "Marvel’s Spider-Man Remastered",
           "tipo": "base",
-          "versao": "20261214-2316",
-          "sha256": "0a5d25ffb74f4165c2dcd38c1636a5debea715af561fa377025ca22e2e8ff21c",
-          "bytes": 2717286,
-          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
-          "criadoEm": "2026-12-15T02:16:10.640Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1817070-v20261214-2316/base-1817070-v20261214-2316-b13c62.zip"
+          "versao": "20261215-0014",
+          "sha256": "b3ed20f92186b75e206f4363b8b1b70118c638d7c257ed088239e433dcff28a6",
+          "bytes": 2715732,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:14:54.027Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1817070-v20261215-0014/base-1817070-v20261215-0014-499cfa.zip"
         }
       ],
-      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1817070-v20261214-2316/base-1817070-v20261214-2316-b13c62.zip",
-      "baseSha256": "0a5d25ffb74f4165c2dcd38c1636a5debea715af561fa377025ca22e2e8ff21c",
-      "baseBytes": 2717286,
-      "baseSource": "hubcap",
-      "manifestCount": 15,
-      "baseUpdatedAt": "2026-12-15T02:16:10.640Z"
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1817070-v20261215-0014/base-1817070-v20261215-0014-499cfa.zip",
+      "baseSha256": "b3ed20f92186b75e206f4363b8b1b70118c638d7c257ed088239e433dcff28a6",
+      "baseBytes": 2715732,
+      "baseSource": "luie",
+      "manifestCount": 14,
+      "baseUpdatedAt": "2026-12-15T03:14:54.027Z"
     },
     "2483190": {
       "title": "Forza Horizon 6",
