@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T02:21:57.092Z",
+  "updatedAt": "2026-12-15T03:12:49.517Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -118,15 +118,21 @@
           "appid": "945360",
           "title": "Among Us",
           "installDir": "Among Us",
-          "tipo": "online",
-          "versao": "20261203-0308",
-          "sha256": "32e0ee5d3ccec15b652ff2ee5f791815702e83c630ca2938a18b609d1894ecf0",
+          "tipo": "base",
+          "versao": "20261215-0012",
+          "sha256": "c0e648ab3f6defe620a46aa93ca2e8ca1cd4ae9bcdde9335285854d0ab547baa",
           "bytes": 48992,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-03T06:08:53.151Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-945360-v20261203-0308/fix-945360-v20261203-0308-c4ae0c.zip"
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:12:47.060Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-945360-v20261215-0012/base-945360-v20261215-0012-0b5c9c.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-945360-v20261215-0012/base-945360-v20261215-0012-0b5c9c.zip",
+      "baseSha256": "c0e648ab3f6defe620a46aa93ca2e8ca1cd4ae9bcdde9335285854d0ab547baa",
+      "baseBytes": 48992,
+      "baseSource": "luie",
+      "manifestCount": 2,
+      "baseUpdatedAt": "2026-12-15T03:12:47.060Z"
     },
     "990080": {
       "title": "Hogwarts Legacy",
