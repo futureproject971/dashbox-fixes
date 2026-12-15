@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:15:47.584Z",
+  "updatedAt": "2026-12-15T03:15:56.402Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -10,33 +10,21 @@
           "appid": "40100",
           "title": "Supreme Commander 2",
           "installDir": "Supreme Commander 2",
-          "tipo": "online",
-          "versao": "20261203-0213",
-          "sha256": "aa303a1f26dbd4ee7d9bf8371ab0fb0b589f2e1bc8932581186e0d414c285a1d",
-          "bytes": 683782,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-03T05:14:11.055Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-40100-v20261203-0213/fix-40100-v20261203-0213-44a5df.zip"
-        },
-        {
-          "versao": "20261201-2321",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-40100-v20261201-2321/fix-40100-v20261201-2321-398f27.zip",
-          "sha256": "2e594b9a88d36f1230cd7f0d5f2d0c7b1c749085da77366298d61f926b1cbd2e",
-          "bytes": 2338,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T02:22:39.982Z"
-        },
-        {
-          "versao": "v20261201-2234",
-          "tipo": "online",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-40100-v20261201-2234/fix-40100-v20261201-2234-06767f.zip",
-          "sha256": "2e594b9a88d36f1230cd7f0d5f2d0c7b1c749085da77366298d61f926b1cbd2e",
-          "bytes": 2338,
-          "changelog": "CorreÃ§Ã£o de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-02T01:33:37Z"
+          "tipo": "base",
+          "versao": "20261215-0015",
+          "sha256": "2e57e4e854dff303dd7e1aa8e4807edaad1cbd76247e24e763cd594bd5531609",
+          "bytes": 15847,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:15:54.143Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-40100-v20261215-0015/base-40100-v20261215-0015-14b71a.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-40100-v20261215-0015/base-40100-v20261215-0015-14b71a.zip",
+      "baseSha256": "2e57e4e854dff303dd7e1aa8e4807edaad1cbd76247e24e763cd594bd5531609",
+      "baseBytes": 15847,
+      "baseSource": "luie",
+      "manifestCount": 1,
+      "baseUpdatedAt": "2026-12-15T03:15:54.143Z"
     },
     "220240": {
       "title": "Far Cry 3",
