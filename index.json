@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:13:25.116Z",
+  "updatedAt": "2026-12-15T03:13:41.561Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -47,14 +47,20 @@
           "title": "Far Cry 3",
           "installDir": "Far Cry 3",
           "tipo": "online",
-          "versao": "20261203-0157",
-          "sha256": "7a07d462c56aea39e2b76340be4e46912a60e29ec7c73ceacd6c7e44f4aaf183",
-          "bytes": 4292491,
+          "versao": "20261215-0013",
+          "sha256": "6d2836784f85e1b9cf7d0adab6fbb4dff6f6d49576e9c7973bbcc380c9fb7057",
+          "bytes": 4306198,
           "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-03T04:57:59.649Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-220240-v20261203-0157/fix-220240-v20261203-0157-b95231.zip"
+          "criadoEm": "2026-12-15T03:13:37.887Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-220240-v20261215-0013/fix-220240-v20261215-0013-aa5dbc.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-220240-v20261215-0013/base-220240-v20261215-0013-4a32bf.zip",
+      "baseSha256": "10c273a69b303faec23b3f4df5f68ec7b28f5298c0d0b82dfb4ab03e5bddbadc",
+      "baseBytes": 437671,
+      "baseSource": "hubcap",
+      "manifestCount": 21,
+      "baseUpdatedAt": "2026-12-15T03:13:37.887Z"
     },
     "250400": {
       "title": "How to Survive",
