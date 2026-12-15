@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T02:16:13.583Z",
+  "updatedAt": "2026-12-15T02:18:47.268Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -272,6 +272,18 @@
           "title": "Neon White",
           "installDir": "Neon White",
           "tipo": "base",
+          "versao": "20261214-2318",
+          "sha256": "f542baa41eaa6954b6bde3a764c9449e5d3291831b6e657d8a4a0bd12aa5fccf",
+          "bytes": 296657,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-15T02:18:44.573Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-2318/base-1533420-v20261214-2318-651344.zip"
+        },
+        {
+          "appid": "1533420",
+          "title": "Neon White",
+          "installDir": "Neon White",
+          "tipo": "base",
           "versao": "20261214-1918",
           "sha256": "dacd016b6b2ab618dbff69ee96a02fb93bf31ecd88c4fe3e049d1c2de01c81b5",
           "bytes": 296657,
@@ -304,12 +316,12 @@
           "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-1914/base-1533420-v20261214-1914-d3482e.zip"
         }
       ],
-      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-1918/base-1533420-v20261214-1918-4d4d97.zip",
-      "baseSha256": "dacd016b6b2ab618dbff69ee96a02fb93bf31ecd88c4fe3e049d1c2de01c81b5",
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1533420-v20261214-2318/base-1533420-v20261214-2318-651344.zip",
+      "baseSha256": "f542baa41eaa6954b6bde3a764c9449e5d3291831b6e657d8a4a0bd12aa5fccf",
       "baseBytes": 296657,
       "baseSource": "hubcap",
       "manifestCount": 3,
-      "baseUpdatedAt": "2026-12-14T22:18:23.938Z"
+      "baseUpdatedAt": "2026-12-15T02:18:44.573Z"
     },
     "1817070": {
       "title": "Marvel’s Spider-Man Remastered",
