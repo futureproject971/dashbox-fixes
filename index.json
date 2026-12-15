@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:15:29.640Z",
+  "updatedAt": "2026-12-15T03:15:39.488Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -346,15 +346,21 @@
           "appid": "2668510",
           "title": "Red Dead Redemption",
           "installDir": "Red Dead Redemption",
-          "tipo": "online",
-          "versao": "20261207-1313",
-          "sha256": "59a6a9cd341117534706bb3ba5fba2af67132e0e2ca91e0bc8a7d1fe9efdfb7e",
-          "bytes": 671502,
-          "changelog": "Correção de compatibilidade e desempenho do jogo",
-          "criadoEm": "2026-12-07T16:13:38.455Z",
-          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2668510-v20261207-1313/fix-2668510-v20261207-1313-1b2aa5.zip"
+          "tipo": "base",
+          "versao": "20261215-0015",
+          "sha256": "682d0a053b16679089d0dc3b8e7f381d957320efa52200a53c20ed75265069b7",
+          "bytes": 17777,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-15T03:15:37.224Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2668510-v20261215-0015/base-2668510-v20261215-0015-14f69d.zip"
         }
-      ]
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2668510-v20261215-0015/base-2668510-v20261215-0015-14f69d.zip",
+      "baseSha256": "682d0a053b16679089d0dc3b8e7f381d957320efa52200a53c20ed75265069b7",
+      "baseBytes": 17777,
+      "baseSource": "luie",
+      "manifestCount": 3,
+      "baseUpdatedAt": "2026-12-15T03:15:37.224Z"
     },
     "3168600": {
       "title": "Among Us 3D",
