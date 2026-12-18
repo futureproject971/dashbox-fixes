@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:16:05.555Z",
+  "updatedAt": "2026-12-18T21:18:31.077Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -505,6 +505,30 @@
       "baseSource": "luie",
       "manifestCount": 3,
       "baseUpdatedAt": "2026-12-15T03:15:02.397Z"
+    },
+    "5189950": {
+      "title": "Winx Club - Moonlight Quest",
+      "installDir": "Winx Club - Moonlight Quest",
+      "fixes": [
+        {
+          "appid": "5189950",
+          "title": "Winx Club - Moonlight Quest",
+          "installDir": "Winx Club - Moonlight Quest",
+          "tipo": "base",
+          "versao": "20261218-1818",
+          "sha256": "fbac1b9315934c60578d4fadb1c3606d081098cc8e6c3932ce09984f4dc2bfef",
+          "bytes": 204092,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-18T21:18:27.763Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-5189950-v20261218-1818/base-5189950-v20261218-1818-491a70.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-5189950-v20261218-1818/base-5189950-v20261218-1818-491a70.zip",
+      "baseSha256": "fbac1b9315934c60578d4fadb1c3606d081098cc8e6c3932ce09984f4dc2bfef",
+      "baseBytes": 204092,
+      "baseSource": "hubcap",
+      "manifestCount": 1,
+      "baseUpdatedAt": "2026-12-18T21:18:27.763Z"
     }
   }
 }
