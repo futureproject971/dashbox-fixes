@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T23:24:59.410Z",
+  "updatedAt": "2026-12-19T23:27:12.810Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -517,6 +517,30 @@
       "baseSource": "luie",
       "manifestCount": 3,
       "baseUpdatedAt": "2026-12-15T03:15:02.397Z"
+    },
+    "4950470": {
+      "title": "Tidy Up Together",
+      "installDir": "Tidy Up Together",
+      "fixes": [
+        {
+          "appid": "4950470",
+          "title": "Tidy Up Together",
+          "installDir": "Tidy Up Together",
+          "tipo": "base",
+          "versao": "20261219-2027",
+          "sha256": "c8608bbb75f7aa7949efa34e887d6f6f5d9e849a637a5879fd1b46f5fcd5aec1",
+          "bytes": 171578,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-19T23:27:10.389Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4950470-v20261219-2027/base-4950470-v20261219-2027-496af2.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4950470-v20261219-2027/base-4950470-v20261219-2027-496af2.zip",
+      "baseSha256": "c8608bbb75f7aa7949efa34e887d6f6f5d9e849a637a5879fd1b46f5fcd5aec1",
+      "baseBytes": 171578,
+      "baseSource": "hubcap",
+      "manifestCount": 3,
+      "baseUpdatedAt": "2026-12-19T23:27:10.389Z"
     },
     "4962010": {
       "title": "Mall: Tidy Up Together",
