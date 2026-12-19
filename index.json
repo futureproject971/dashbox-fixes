@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T23:24:49.021Z",
+  "updatedAt": "2026-12-19T23:24:59.410Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -517,6 +517,30 @@
       "baseSource": "luie",
       "manifestCount": 3,
       "baseUpdatedAt": "2026-12-15T03:15:02.397Z"
+    },
+    "4962010": {
+      "title": "Mall: Tidy Up Together",
+      "installDir": "Mall Tidy Up Together",
+      "fixes": [
+        {
+          "appid": "4962010",
+          "title": "Mall: Tidy Up Together",
+          "installDir": "Mall Tidy Up Together",
+          "tipo": "base",
+          "versao": "20261219-2024",
+          "sha256": "e344469d70906e4f592eb4cc051d7c7ba3d87cdaad9b0db34d51525c949c0f19",
+          "bytes": 65417,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-19T23:24:57.260Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4962010-v20261219-2024/base-4962010-v20261219-2024-6fae47.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4962010-v20261219-2024/base-4962010-v20261219-2024-6fae47.zip",
+      "baseSha256": "e344469d70906e4f592eb4cc051d7c7ba3d87cdaad9b0db34d51525c949c0f19",
+      "baseBytes": 65417,
+      "baseSource": "hubcap",
+      "manifestCount": 4,
+      "baseUpdatedAt": "2026-12-19T23:24:57.260Z"
     },
     "5189950": {
       "title": "Winx Club - Moonlight Quest",
