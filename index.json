@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T13:30:19.939Z",
+  "updatedAt": "2026-12-22T17:13:04.946Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -145,6 +145,30 @@
       "baseSource": "luie",
       "manifestCount": 5,
       "baseUpdatedAt": "2026-12-15T03:14:15.793Z"
+    },
+    "1086940": {
+      "title": "Baldur's Gate 3",
+      "installDir": "Baldur's Gate 3",
+      "fixes": [
+        {
+          "appid": "1086940",
+          "title": "Baldur's Gate 3",
+          "installDir": "Baldur's Gate 3",
+          "tipo": "base",
+          "versao": "20261222-1412",
+          "sha256": "fde93fc94afa746303f427ac0a1d6209be83167052da63c6af3142fdcfe37c6d",
+          "bytes": 26154003,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-22T17:12:59.051Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1086940-v20261222-1412/base-1086940-v20261222-1412-83df8f.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1086940-v20261222-1412/base-1086940-v20261222-1412-83df8f.zip",
+      "baseSha256": "fde93fc94afa746303f427ac0a1d6209be83167052da63c6af3142fdcfe37c6d",
+      "baseBytes": 26154003,
+      "baseSource": "hubcap",
+      "manifestCount": 55,
+      "baseUpdatedAt": "2026-12-22T17:12:59.051Z"
     },
     "1091500": {
       "title": "Cyberpunk 2077",
