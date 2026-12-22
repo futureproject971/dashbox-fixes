@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T23:27:12.810Z",
+  "updatedAt": "2026-12-22T13:30:19.939Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -301,6 +301,30 @@
       "baseSource": "luie",
       "manifestCount": 14,
       "baseUpdatedAt": "2026-12-15T03:14:54.027Z"
+    },
+    "2172010": {
+      "title": "Until Dawn™",
+      "installDir": "Until Dawn™",
+      "fixes": [
+        {
+          "appid": "2172010",
+          "title": "Until Dawn™",
+          "installDir": "Until Dawn™",
+          "tipo": "base",
+          "versao": "20261222-1030",
+          "sha256": "0adaaf825653f97772d60619d7cee9fe084fce5cb5abde7a72a2044c0105f894",
+          "bytes": 17667,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-22T13:30:17.404Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2172010-v20261222-1030/base-2172010-v20261222-1030-3b8317.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-2172010-v20261222-1030/base-2172010-v20261222-1030-3b8317.zip",
+      "baseSha256": "0adaaf825653f97772d60619d7cee9fe084fce5cb5abde7a72a2044c0105f894",
+      "baseBytes": 17667,
+      "baseSource": "luie",
+      "manifestCount": 3,
+      "baseUpdatedAt": "2026-12-22T13:30:17.404Z"
     },
     "2483190": {
       "title": "Forza Horizon 6",
