@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T17:13:04.946Z",
+  "updatedAt": "2026-12-23T21:36:43.398Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -97,6 +97,30 @@
       "baseSource": "luie",
       "manifestCount": 4,
       "baseUpdatedAt": "2026-12-15T03:16:02.227Z"
+    },
+    "381210": {
+      "title": "Dead by Daylight",
+      "installDir": "Dead by Daylight",
+      "fixes": [
+        {
+          "appid": "381210",
+          "title": "Dead by Daylight",
+          "installDir": "Dead by Daylight",
+          "tipo": "base",
+          "versao": "20261223-1836",
+          "sha256": "5c463ec31cb943746cd196aacfa2ad6220d478969da05a41206e7ce62b3d0f5a",
+          "bytes": 19142,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-23T21:36:40.841Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-381210-v20261223-1836/base-381210-v20261223-1836-70a02f.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-381210-v20261223-1836/base-381210-v20261223-1836-70a02f.zip",
+      "baseSha256": "5c463ec31cb943746cd196aacfa2ad6220d478969da05a41206e7ce62b3d0f5a",
+      "baseBytes": 19142,
+      "baseSource": "luie",
+      "manifestCount": 3,
+      "baseUpdatedAt": "2026-12-23T21:36:40.841Z"
     },
     "945360": {
       "title": "Among Us",
