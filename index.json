@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T01:53:02.523Z",
+  "updatedAt": "2026-12-24T13:40:19.635Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -289,6 +289,30 @@
       "baseSource": "luie",
       "manifestCount": 2,
       "baseUpdatedAt": "2026-12-15T03:15:45.223Z"
+    },
+    "1259420": {
+      "title": "Days Gone",
+      "installDir": "Days Gone",
+      "fixes": [
+        {
+          "appid": "1259420",
+          "title": "Days Gone",
+          "installDir": "Days Gone",
+          "tipo": "base",
+          "versao": "20261224-1040",
+          "sha256": "6b3a841c12240930f5edcbf3b3b0a0ff330108cf194fb784add38ed296edf19e",
+          "bytes": 16180,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-24T13:40:17.196Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1259420-v20261224-1040/base-1259420-v20261224-1040-fe466c.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1259420-v20261224-1040/base-1259420-v20261224-1040-fe466c.zip",
+      "baseSha256": "6b3a841c12240930f5edcbf3b3b0a0ff330108cf194fb784add38ed296edf19e",
+      "baseBytes": 16180,
+      "baseSource": "luie",
+      "manifestCount": 2,
+      "baseUpdatedAt": "2026-12-24T13:40:17.196Z"
     },
     "1384160": {
       "title": "GUILTY GEAR -STRIVE-",
