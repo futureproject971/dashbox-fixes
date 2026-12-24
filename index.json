@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T01:49:56.784Z",
+  "updatedAt": "2026-12-24T01:53:02.523Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -145,6 +145,30 @@
       "baseSource": "luie",
       "manifestCount": 3,
       "baseUpdatedAt": "2026-12-23T21:36:40.841Z"
+    },
+    "648800": {
+      "title": "Raft",
+      "installDir": "Raft",
+      "fixes": [
+        {
+          "appid": "648800",
+          "title": "Raft",
+          "installDir": "Raft",
+          "tipo": "base",
+          "versao": "20261223-2253",
+          "sha256": "1dc10c6e111e055224f9b6ff4e3f353a83b08c73e47601896a0cd83b2d4f5a51",
+          "bytes": 323580,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-24T01:53:00.053Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-648800-v20261223-2253/base-648800-v20261223-2253-a45a29.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-648800-v20261223-2253/base-648800-v20261223-2253-a45a29.zip",
+      "baseSha256": "1dc10c6e111e055224f9b6ff4e3f353a83b08c73e47601896a0cd83b2d4f5a51",
+      "baseBytes": 323580,
+      "baseSource": "hubcap",
+      "manifestCount": 2,
+      "baseUpdatedAt": "2026-12-24T01:53:00.053Z"
     },
     "945360": {
       "title": "Among Us",
