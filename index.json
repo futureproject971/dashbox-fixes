@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:36:43.398Z",
+  "updatedAt": "2026-12-24T01:49:56.784Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -97,6 +97,30 @@
       "baseSource": "luie",
       "manifestCount": 4,
       "baseUpdatedAt": "2026-12-15T03:16:02.227Z"
+    },
+    "313120": {
+      "title": "Stranded Deep",
+      "installDir": "Stranded Deep",
+      "fixes": [
+        {
+          "appid": "313120",
+          "title": "Stranded Deep",
+          "installDir": "Stranded Deep",
+          "tipo": "base",
+          "versao": "20261223-2249",
+          "sha256": "1450f8dae023d7e378ea63ba00654eabfa9bf2aae769a713e5c51c62d7cc8e15",
+          "bytes": 192566,
+          "changelog": "Pacote base Steam (luie+hubcap-gen) gerado pelo Worker",
+          "criadoEm": "2026-12-24T01:49:54.320Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-313120-v20261223-2249/base-313120-v20261223-2249-5ec833.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-313120-v20261223-2249/base-313120-v20261223-2249-5ec833.zip",
+      "baseSha256": "1450f8dae023d7e378ea63ba00654eabfa9bf2aae769a713e5c51c62d7cc8e15",
+      "baseBytes": 192566,
+      "baseSource": "luie+hubcap-gen",
+      "manifestCount": 5,
+      "baseUpdatedAt": "2026-12-24T01:49:54.320Z"
     },
     "381210": {
       "title": "Dead by Daylight",
