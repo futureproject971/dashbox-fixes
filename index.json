@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:46:21.632Z",
+  "updatedAt": "2026-12-30T18:47:01.564Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -145,6 +145,30 @@
       "baseSource": "luie",
       "manifestCount": 3,
       "baseUpdatedAt": "2026-12-23T21:36:40.841Z"
+    },
+    "425220": {
+      "title": "One Piece Burning Blood",
+      "installDir": "One Piece Burning Blood",
+      "fixes": [
+        {
+          "appid": "425220",
+          "title": "One Piece Burning Blood",
+          "installDir": "One Piece Burning Blood",
+          "tipo": "base",
+          "versao": "20261230-1546",
+          "sha256": "bc9cb44813cd9e6b5f2d481385529ebdcd4ff9352f34511799c114332c25b692",
+          "bytes": 15766,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-30T18:46:59.299Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-425220-v20261230-1546/base-425220-v20261230-1546-bf6461.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-425220-v20261230-1546/base-425220-v20261230-1546-bf6461.zip",
+      "baseSha256": "bc9cb44813cd9e6b5f2d481385529ebdcd4ff9352f34511799c114332c25b692",
+      "baseBytes": 15766,
+      "baseSource": "luie",
+      "manifestCount": 2,
+      "baseUpdatedAt": "2026-12-30T18:46:59.299Z"
     },
     "648800": {
       "title": "Raft",
