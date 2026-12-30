@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T13:40:19.635Z",
+  "updatedAt": "2026-12-30T10:49:44.415Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -637,6 +637,30 @@
       "baseSource": "luie",
       "manifestCount": 1,
       "baseUpdatedAt": "2026-12-15T03:14:25.165Z"
+    },
+    "4115450": {
+      "title": "Phantom Blade Zero",
+      "installDir": "Phantom Blade Zero",
+      "fixes": [
+        {
+          "appid": "4115450",
+          "title": "Phantom Blade Zero",
+          "installDir": "Phantom Blade Zero",
+          "tipo": "base",
+          "versao": "20261230-0749",
+          "sha256": "a3f5b442eab94adcd708257187648e29839e0e6629492f13552f0b7f112596db",
+          "bytes": 4595391,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-30T10:49:41.667Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4115450-v20261230-0749/base-4115450-v20261230-0749-4e012a.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-4115450-v20261230-0749/base-4115450-v20261230-0749-4e012a.zip",
+      "baseSha256": "a3f5b442eab94adcd708257187648e29839e0e6629492f13552f0b7f112596db",
+      "baseBytes": 4595391,
+      "baseSource": "hubcap",
+      "manifestCount": 3,
+      "baseUpdatedAt": "2026-12-30T10:49:41.667Z"
     },
     "4704690": {
       "title": "MECCHA CHAMELEON",
