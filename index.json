@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:40:20.349Z",
+  "updatedAt": "2026-12-30T18:46:21.632Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -241,6 +241,30 @@
       "baseSource": "hubcap",
       "manifestCount": 55,
       "baseUpdatedAt": "2026-12-22T17:12:59.051Z"
+    },
+    "1089090": {
+      "title": "ONE PIECE: PIRATE WARRIORS 4",
+      "installDir": "ONE PIECE PIRATE WARRIORS 4",
+      "fixes": [
+        {
+          "appid": "1089090",
+          "title": "ONE PIECE: PIRATE WARRIORS 4",
+          "installDir": "ONE PIECE PIRATE WARRIORS 4",
+          "tipo": "base",
+          "versao": "20261230-1546",
+          "sha256": "136b1caaecba3561ca7a5097ee2ca982f5702f124ee961fd60fe7a7e36ac0043",
+          "bytes": 936122,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-30T18:46:18.714Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1089090-v20261230-1546/base-1089090-v20261230-1546-f29da9.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-1089090-v20261230-1546/base-1089090-v20261230-1546-f29da9.zip",
+      "baseSha256": "136b1caaecba3561ca7a5097ee2ca982f5702f124ee961fd60fe7a7e36ac0043",
+      "baseBytes": 936122,
+      "baseSource": "hubcap",
+      "manifestCount": 18,
+      "baseUpdatedAt": "2026-12-30T18:46:18.714Z"
     },
     "1091500": {
       "title": "Cyberpunk 2077",
