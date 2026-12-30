@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:49:44.415Z",
+  "updatedAt": "2026-12-30T18:40:20.349Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -589,6 +589,30 @@
       "baseSource": "luie",
       "manifestCount": 1,
       "baseUpdatedAt": "2026-12-15T03:15:17.856Z"
+    },
+    "3751950": {
+      "title": "Assassin's Creed Black Flag Resynced",
+      "installDir": "Assassin's Creed Black Flag Resynced",
+      "fixes": [
+        {
+          "appid": "3751950",
+          "title": "Assassin's Creed Black Flag Resynced",
+          "installDir": "Assassin's Creed Black Flag Resynced",
+          "tipo": "base",
+          "versao": "20261230-1540",
+          "sha256": "9b0c2a4dcac3a687f532b17b9c76c86022abb5368ceeeaaf0ed2a9e12f95c7ca",
+          "bytes": 4454,
+          "changelog": "Pacote base Steam (luie) gerado pelo Worker",
+          "criadoEm": "2026-12-30T18:40:17.818Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3751950-v20261230-1540/base-3751950-v20261230-1540-59a943.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3751950-v20261230-1540/base-3751950-v20261230-1540-59a943.zip",
+      "baseSha256": "9b0c2a4dcac3a687f532b17b9c76c86022abb5368ceeeaaf0ed2a9e12f95c7ca",
+      "baseBytes": 4454,
+      "baseSource": "luie",
+      "manifestCount": 2,
+      "baseUpdatedAt": "2026-12-30T18:40:17.818Z"
     },
     "3832030": {
       "title": "BOOST VECTOR EX",
