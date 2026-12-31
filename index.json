@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:47:01.564Z",
+  "updatedAt": "2026-12-31T03:56:47.354Z",
   "games": {
     "40100": {
       "title": "Supreme Commander 2",
@@ -613,6 +613,30 @@
       "baseSource": "luie",
       "manifestCount": 1,
       "baseUpdatedAt": "2026-12-15T03:15:26.774Z"
+    },
+    "3321460": {
+      "title": "Crimson Desert Enhanced",
+      "installDir": "Crimson Desert Enhanced",
+      "fixes": [
+        {
+          "appid": "3321460",
+          "title": "Crimson Desert Enhanced",
+          "installDir": "Crimson Desert Enhanced",
+          "tipo": "base",
+          "versao": "20261231-0056",
+          "sha256": "0636b73234f601a2f4c0ffb4e2ccf1ed54da9e6cbe5a87e4df03912762521dae",
+          "bytes": 12578211,
+          "changelog": "Pacote base Steam (hubcap) gerado pelo Worker",
+          "criadoEm": "2026-12-31T03:56:42.797Z",
+          "url": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3321460-v20261231-0056/base-3321460-v20261231-0056-973b62.zip"
+        }
+      ],
+      "baseUrl": "https://github.com/futureproject971/dashbox-fixes/releases/download/fix-3321460-v20261231-0056/base-3321460-v20261231-0056-973b62.zip",
+      "baseSha256": "0636b73234f601a2f4c0ffb4e2ccf1ed54da9e6cbe5a87e4df03912762521dae",
+      "baseBytes": 12578211,
+      "baseSource": "hubcap",
+      "manifestCount": 14,
+      "baseUpdatedAt": "2026-12-31T03:56:42.797Z"
     },
     "3527290": {
       "title": "PEAK",
